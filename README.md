@@ -55,6 +55,7 @@ Lessons are organized into progressive learning paths—starting from allocation
 | Lesson | Tutorial | Benchmark | Focus |
 |---|---|---|---|
 | Delegate Caching | [English](CSharpLessons/DelegateCaching/Tutorial/en.md) · [Português](CSharpLessons/DelegateCaching/Tutorial/pt-br.md) | [Results](CSharpLessons/DelegateCaching/Benchmark.md) | Cached `static` delegates, constrained structs, & `delegate*` |
+| Virtual Dispatch | [English](CSharpLessons/VirtualDispatch/Tutorial/en.md) · [Português](CSharpLessons/VirtualDispatch/Tutorial/pt-br.md) | [Results](CSharpLessons/VirtualDispatch/Benchmark.md) | Polymorphic `virtual` calls vs `enum` switch & generic struct batches |
 
 ### 4. Concurrency & Serialization
 
