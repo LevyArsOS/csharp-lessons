@@ -48,10 +48,14 @@ Lessons are organized into progressive learning paths—starting from allocation
 |---|---|---|---|
 | Data Locality | [English](CSharpLessons/DataLocality/Tutorial/en.md) · [Português](CSharpLessons/DataLocality/Tutorial/pt-br.md) | [Results](CSharpLessons/DataLocality/Benchmark.md) | Contiguous `struct[]` vs scattered `List<class>` |
 | SoA vs AoS (SIMD) | [English](CSharpLessons/SoaVsAos/Tutorial/en.md) · [Português](CSharpLessons/SoaVsAos/Tutorial/pt-br.md) | [Results](CSharpLessons/SoaVsAos/Benchmark.md) | Hot channel packing & AVX2 `Vector<float>` |
+| Sparse Set | [English](CSharpLessons/SparseSet/Tutorial/en.md) · [Português](CSharpLessons/SparseSet/Tutorial/pt-br.md) | [Results](CSharpLessons/SparseSet/Benchmark.md) | Dense ECS `Span<T>` pools & $O(1)$ swap-and-pop |
 
 ### 3. Dispatch & Control Flow
 
-*Planned:* virtual and interface dispatch vs. devirtualization, branch prediction, and delegate overhead.
+| Lesson | Tutorial | Benchmark | Focus |
+|---|---|---|---|
+| Delegate Caching | [English](CSharpLessons/DelegateCaching/Tutorial/en.md) · [Português](CSharpLessons/DelegateCaching/Tutorial/pt-br.md) | [Results](CSharpLessons/DelegateCaching/Benchmark.md) | Cached `static` delegates, constrained structs, & `delegate*` |
+| Virtual Dispatch | [English](CSharpLessons/VirtualDispatch/Tutorial/en.md) · [Português](CSharpLessons/VirtualDispatch/Tutorial/pt-br.md) | [Results](CSharpLessons/VirtualDispatch/Benchmark.md) | Polymorphic `virtual` calls vs `enum` switch & generic struct batches |
 
 ### 4. Concurrency & Serialization
 
