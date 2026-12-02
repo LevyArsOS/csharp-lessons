@@ -2,6 +2,26 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [SemVer](https://semver.org).
 
+## [0.4.0](https://github.com/LevyArsOS/csharp-lessons/compare/v0.3.0...v0.4.0) - 2026-12-02
+
+### Added
+- **virtual-dispatch:** add EnemyData switch and IEnemyBehavior batches [#25] (421c900)
+- **sparse-set:** add VelocityComponent, DictionaryStore, and SparseSet<T> [#21] (acb910c)
+- **delegate-caching:** add entity state, listener, and dispatcher types [#20] (61f8d32)
+
+### Fixed
+- **tests:** warm up full frame count in HotPathAllocationsTests [#54] (2b9c6d1)
+
+### Performance
+- **sparse-set:** add BenchmarkDotNet suite [#21] (2789a59)
+- **delegate-caching:** add BenchmarkDotNet suite [#20] (01269c1)
+
+### Documentation
+- **virtual-dispatch:** add Portuguese tutorial and update index [#25] (9a1f5b2)
+- **sparse-set:** add Portuguese tutorial and update index [#21] (d3e4ccc)
+- **tutorials:** upgrade HotPathAllocations and ObjectPooling diagrams [#57] (1e64d46)
+- **delegate-caching:** add Portuguese tutorial and update index [#20] (47f7352)
+
 ## [0.3.0](https://github.com/LevyArsOS/csharp-lessons/compare/v0.2.0...v0.3.0) - 2026-11-15
 
 ### Added
