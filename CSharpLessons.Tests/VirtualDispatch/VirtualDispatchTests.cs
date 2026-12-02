@@ -47,13 +47,16 @@ public sealed class VirtualDispatchTests
             }
         }
 
-        // Warmup JIT before measuring allocations.
-        _ = EnemySystem.UpdateVirtual(virtualArr.AsSpan(0, 4).ToArray(), dt);
-        _ = EnemySystem.UpdateEnumSwitch(enumArr.AsSpan(0, 4), dt);
-        _ = EnemySystem.UpdateBatch<MeleeBehavior>(melee.AsSpan(0, 1), dt);
-        _ = EnemySystem.UpdateBatch<RangedBehavior>(ranged.AsSpan(0, 1), dt);
-        _ = EnemySystem.UpdateBatch<TankBehavior>(tank.AsSpan(0, 1), dt);
-        _ = EnemySystem.UpdateBatch<SwarmBehavior>(swarm.AsSpan(0, 1), dt);
+        // Warmup JIT and TieredCompilation before measuring allocations.
+        for (int w = 0; w < 40; w++)
+        {
+            _ = EnemySystem.UpdateVirtual(virtualArr.AsSpan(0, 4).ToArray(), dt);
+            _ = EnemySystem.UpdateEnumSwitch(enumArr.AsSpan(0, 4), dt);
+            _ = EnemySystem.UpdateBatch<MeleeBehavior>(melee.AsSpan(0, 1), dt);
+            _ = EnemySystem.UpdateBatch<RangedBehavior>(ranged.AsSpan(0, 1), dt);
+            _ = EnemySystem.UpdateBatch<TankBehavior>(tank.AsSpan(0, 1), dt);
+            _ = EnemySystem.UpdateBatch<SwarmBehavior>(swarm.AsSpan(0, 1), dt);
+        }
 
         long beforeV = GC.GetAllocatedBytesForCurrentThread();
         double threatV = EnemySystem.UpdateVirtual(virtualArr, dt);
