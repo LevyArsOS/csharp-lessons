@@ -24,4 +24,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Closure display class | Compiler-generated heap class (`<>c__DisplayClass`) holding variables captured by an inline lambda or anonymous method | Passing explicit parameters to a cached `static` delegate |
 | Sparse set | Dual-array ECS container pairing an `entityId`-indexed `_sparse` array with packed `_denseEntities` and `_denseComponents` arrays for $O(1)$ lookup, $O(1)$ swap-and-pop removal, and contiguous `Span<T>` iteration | Hash-bucketed `Dictionary<int, T>` |
 | Guarded devirtualization | RyuJIT optimization that speculates a `virtual` call targets the most common concrete type via a `MethodTable` pointer check before falling back to indirect vtable dispatch | Unconditional compile-time inlining via `where T : struct` generics |
+| Shared array pool (`ArrayPool<T>.Shared`) | Thread-safe power-of-two bucketed pool renting temporary `T[]` scratch buffers that are sliced via `Span<T>` and returned in `finally` | Per-query `new T[n]` heap allocation |
 
