@@ -60,7 +60,9 @@ Lessons are organized into progressive learning paths—starting from allocation
 
 ### 4. Concurrency & Serialization
 
-*Planned:* lock contention, `ValueTask` vs. `Task`, and low-allocation serialization pipelines.
+| Lesson | Tutorial | Benchmark | Focus |
+|---|---|---|---|
+| Zero-Allocation Serialization | [English](CSharpLessons/ZeroAllocSerialization/Tutorial/en.md) · [Português](CSharpLessons/ZeroAllocSerialization/Tutorial/pt-br.md) | [Results](CSharpLessons/ZeroAllocSerialization/Benchmark.md) | `BinaryPrimitives` & `MemoryMarshal.AsBytes` over `Span<byte>` |
 
 
 ## Getting started
