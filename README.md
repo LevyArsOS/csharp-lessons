@@ -63,6 +63,7 @@ Lessons are organized into progressive learning paths—starting from allocation
 | Lesson | Tutorial | Benchmark | Focus |
 |---|---|---|---|
 | Zero-Allocation Serialization | [English](CSharpLessons/ZeroAllocSerialization/Tutorial/en.md) · [Português](CSharpLessons/ZeroAllocSerialization/Tutorial/pt-br.md) | [Results](CSharpLessons/ZeroAllocSerialization/Benchmark.md) | `BinaryPrimitives` & `MemoryMarshal.AsBytes` over `Span<byte>` |
+| Parallel Loops | [English](CSharpLessons/ParallelLoops/Tutorial/en.md) · [Português](CSharpLessons/ParallelLoops/Tutorial/pt-br.md) | [Results](CSharpLessons/ParallelLoops/Benchmark.md) | `Partitioner.Create` range partitioning vs false sharing |
 
 
 ## Getting started
