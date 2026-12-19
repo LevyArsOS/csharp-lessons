@@ -2,6 +2,25 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [SemVer](https://semver.org).
 
+## [0.5.0](https://github.com/LevyArsOS/csharp-lessons/compare/v0.4.0...v0.5.0) - 2026-12-19
+
+### Added
+- **spatial-hash:** add CircleBody, UniformSpatialGrid, and benchmark [#26] (188d1ed)
+- **parallel-loops:** add PhysicsBody, ParallelSimulation, and benchmark [#24] (45c4300)
+- **zero-alloc-serialization:** add EntitySnapshot and SnapshotSerializer [#23] (ee632f3)
+- **array-pool:** add NavigationGrid and GridPathfinder [#22] (8fc9e92)
+
+### Fixed
+- **tests:** disable TieredCompilation in test project [#74] (a6a6cf0)
+- **tests:** warm up full frame count in DataLocalityTests [#71] (cc49a4f)
+
+### Documentation
+- **string-allocations:** note TMP_Text.SetCharArray for Unity Boehm GC [#70] (d9279e1)
+- **spatial-hash:** add Portuguese tutorial [#26] (5703d19)
+- **parallel-loops:** add Portuguese tutorial [#24] (93bf4af)
+- **zero-alloc-serialization:** add Portuguese tutorial and update index [#23] (268aabe)
+- **array-pool:** add Portuguese tutorial and update index [#22] (d32c643)
+
 ## [0.4.0](https://github.com/LevyArsOS/csharp-lessons/compare/v0.3.0...v0.4.0) - 2026-12-02
 
 ### Added
