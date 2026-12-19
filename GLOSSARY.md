@@ -28,4 +28,6 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Blittable struct | A sequential `struct` (`[StructLayout(LayoutKind.Sequential, Pack = 1)]`) with identical managed and native byte layout, copyable via `MemoryMarshal.AsBytes` with zero marshaling overhead | Reference-containing types or auto-layout classes serialized via `JsonSerializer` |
 | False sharing | Cache-coherency ping-pong caused when multiple CPU cores write to distinct variables that share the same 64-byte cache line | A logical data race on the same variable |
 | Range partitioning | Splitting an array into contiguous index slices via `Partitioner.Create(0, length, chunkSize)` so each worker owns private cache lines | Per-index `Parallel.For` work stealing |
+| Uniform spatial grid | Fixed-cell 2D partition indexed via `cy * cols + cx` so broadphase queries only test $3 \times 3$ neighbor cells (`cellSize >= 2 * maxRadius`) | Unbounded $O(n^2)$ all-pairs nested loops |
+| Intrusive linked grid | Storing per-cell entity chains inside pre-allocated `cellHeads[]` and `bodyNext[]` integer arrays with zero per-frame allocations | `Dictionary<(int, int), List<int>>` bucket allocations |
 
