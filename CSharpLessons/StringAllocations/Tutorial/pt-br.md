@@ -167,6 +167,10 @@ long allocated = GC.GetAllocatedBytesForCurrentThread() - before; // 0 B
 
 Use **PerfView** (`GC Heap Alloc Stacks`) para localizar alocações ocultas de `int.ToString()` ou `string.Concat` dentro de loops de frame.
 
+### Nota para Unity e TextMeshPro
+
+Ao enviar texto de combate formatado para a UI da Unity, evite chamar `.ToString()` no buffer de trabalho (o que reintroduz alocação no heap). Passe o `char[]` pré-alocado diretamente com `TMP_Text.SetCharArray(buffer, 0, length)` para evitar pressão no Boehm GC da Unity (Mono/IL2CPP).
+
 ---
 
 ## Resumo e Resultados do Benchmark

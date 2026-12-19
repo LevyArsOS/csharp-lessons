@@ -167,6 +167,10 @@ long allocated = GC.GetAllocatedBytesForCurrentThread() - before; // 0 B
 
 Use **PerfView** (`GC Heap Alloc Stacks`) to catch hidden `int.ToString()` or `string.Concat` allocations inside frame loops.
 
+### Unity & TextMeshPro Note
+
+When feeding formatted combat text into Unity UI, avoid calling `.ToString()` on the scratch buffer (which reintroduces the heap allocation). Pass the pre-allocated `char[]` directly with `TMP_Text.SetCharArray(buffer, 0, length)` so zero bytes hit Unity's non-compacting Boehm GC (Mono/IL2CPP).
+
 ---
 
 ## Summary and Benchmark Results
