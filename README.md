@@ -41,6 +41,7 @@ Lessons are organized into progressive learning paths—starting from allocation
 | Object Pooling | [English](CSharpLessons/ObjectPooling/Tutorial/en.md) · [Português](CSharpLessons/ObjectPooling/Tutorial/pt-br.md) | [Results](CSharpLessons/ObjectPooling/Benchmark.md) | `ObjectPool<T>` reuse & zero steady-state GC |
 | Hot-Path Allocations | [English](CSharpLessons/HotPathAllocations/Tutorial/en.md) · [Português](CSharpLessons/HotPathAllocations/Tutorial/pt-br.md) | [Results](CSharpLessons/HotPathAllocations/Benchmark.md) | `NonAlloc` scratch buffers vs per-frame LINQ |
 | String Allocations | [English](CSharpLessons/StringAllocations/Tutorial/en.md) · [Português](CSharpLessons/StringAllocations/Tutorial/pt-br.md) | [Results](CSharpLessons/StringAllocations/Benchmark.md) | `Span<char>` `TryFormat` & lookup tables |
+| ArrayPool | [English](CSharpLessons/ArrayPool/Tutorial/en.md) · [Português](CSharpLessons/ArrayPool/Tutorial/pt-br.md) | [Results](CSharpLessons/ArrayPool/Benchmark.md) | `ArrayPool<T>.Shared` scratch buffers & `Span<T>` |
 
 ### 2. Data Layout & SIMD
 
@@ -49,6 +50,7 @@ Lessons are organized into progressive learning paths—starting from allocation
 | Data Locality | [English](CSharpLessons/DataLocality/Tutorial/en.md) · [Português](CSharpLessons/DataLocality/Tutorial/pt-br.md) | [Results](CSharpLessons/DataLocality/Benchmark.md) | Contiguous `struct[]` vs scattered `List<class>` |
 | SoA vs AoS (SIMD) | [English](CSharpLessons/SoaVsAos/Tutorial/en.md) · [Português](CSharpLessons/SoaVsAos/Tutorial/pt-br.md) | [Results](CSharpLessons/SoaVsAos/Benchmark.md) | Hot channel packing & AVX2 `Vector<float>` |
 | Sparse Set | [English](CSharpLessons/SparseSet/Tutorial/en.md) · [Português](CSharpLessons/SparseSet/Tutorial/pt-br.md) | [Results](CSharpLessons/SparseSet/Benchmark.md) | Dense ECS `Span<T>` pools & $O(1)$ swap-and-pop |
+| Spatial Hash | [English](CSharpLessons/SpatialHash/Tutorial/en.md) · [Português](CSharpLessons/SpatialHash/Tutorial/pt-br.md) | [Results](CSharpLessons/SpatialHash/Benchmark.md) | Intrusive `head[]` / `next[]` uniform grid vs $O(n^2)$ broadphase |
 
 ### 3. Dispatch & Control Flow
 
@@ -59,7 +61,10 @@ Lessons are organized into progressive learning paths—starting from allocation
 
 ### 4. Concurrency & Serialization
 
-*Planned:* lock contention, `ValueTask` vs. `Task`, and low-allocation serialization pipelines.
+| Lesson | Tutorial | Benchmark | Focus |
+|---|---|---|---|
+| Zero-Allocation Serialization | [English](CSharpLessons/ZeroAllocSerialization/Tutorial/en.md) · [Português](CSharpLessons/ZeroAllocSerialization/Tutorial/pt-br.md) | [Results](CSharpLessons/ZeroAllocSerialization/Benchmark.md) | `BinaryPrimitives` & `MemoryMarshal.AsBytes` over `Span<byte>` |
+| Parallel Loops | [English](CSharpLessons/ParallelLoops/Tutorial/en.md) · [Português](CSharpLessons/ParallelLoops/Tutorial/pt-br.md) | [Results](CSharpLessons/ParallelLoops/Benchmark.md) | `Partitioner.Create` range partitioning vs false sharing |
 
 
 ## Getting started

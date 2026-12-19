@@ -19,9 +19,9 @@ namespace CSharpLessons.Tests.DataLocality
 
             double classSum = ParticleUpdateSimulator.UpdateClassList(classList, dt, frames);
 
-            // Warmup before checking thread allocations
-            var warmup = ParticleUpdateSimulator.CreateStructArray(16);
-            _ = ParticleUpdateSimulator.UpdateStructArray(warmup, dt, 1);
+            // Warm up full count and frame count so .NET 9 TieredCompilation settles before measuring.
+            var warmup = ParticleUpdateSimulator.CreateStructArray(count);
+            _ = ParticleUpdateSimulator.UpdateStructArray(warmup, dt, frames);
 
             long before = GC.GetAllocatedBytesForCurrentThread();
             double structSum = ParticleUpdateSimulator.UpdateStructArray(structArray, dt, frames);
