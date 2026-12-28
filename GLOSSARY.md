@@ -30,4 +30,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Range partitioning | Splitting an array into contiguous index slices via `Partitioner.Create(0, length, chunkSize)` so each worker owns private cache lines | Per-index `Parallel.For` work stealing |
 | Uniform spatial grid | Fixed-cell 2D partition indexed via `cy * cols + cx` so broadphase queries only test $3 \times 3$ neighbor cells (`cellSize >= 2 * maxRadius`) | Unbounded $O(n^2)$ all-pairs nested loops |
 | Intrusive linked grid | Storing per-cell entity chains inside pre-allocated `cellHeads[]` and `bodyNext[]` integer arrays with zero per-frame allocations | `Dictionary<(int, int), List<int>>` bucket allocations |
+| Struct state machine | Value-type FSM struct (`AbilitySequenceState`) stored inline in a contiguous array and stepped via `Span<T>` with zero heap allocation per tick or reset | Compiler-generated `<Run>d__` `IEnumerator` iterator classes on the heap |
 
