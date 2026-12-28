@@ -31,4 +31,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Uniform spatial grid | Fixed-cell 2D partition indexed via `cy * cols + cx` so broadphase queries only test $3 \times 3$ neighbor cells (`cellSize >= 2 * maxRadius`) | Unbounded $O(n^2)$ all-pairs nested loops |
 | Intrusive linked grid | Storing per-cell entity chains inside pre-allocated `cellHeads[]` and `bodyNext[]` integer arrays with zero per-frame allocations | `Dictionary<(int, int), List<int>>` bucket allocations |
 | Struct state machine | Value-type FSM struct (`AbilitySequenceState`) stored inline in a contiguous array and stepped via `Span<T>` with zero heap allocation per tick or reset | Compiler-generated `<Run>d__` `IEnumerator` iterator classes on the heap |
+| Hot-reload state separation | Storing mutable entity state in a contiguous `AgentState[]` buffer separate from immutable `SimulationRules` and stateless `ISimulationRuleSystem` instances swapped in $O(1)$ | Re-instantiating and migrating heap-allocated OOP agent graphs on reload |
 
