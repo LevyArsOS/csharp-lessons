@@ -42,6 +42,7 @@ Lessons are organized into progressive learning paths—starting from allocation
 | Hot-Path Allocations | [English](CSharpLessons/HotPathAllocations/Tutorial/en.md) · [Português](CSharpLessons/HotPathAllocations/Tutorial/pt-br.md) | [Results](CSharpLessons/HotPathAllocations/Benchmark.md) | `NonAlloc` scratch buffers vs per-frame LINQ |
 | String Allocations | [English](CSharpLessons/StringAllocations/Tutorial/en.md) · [Português](CSharpLessons/StringAllocations/Tutorial/pt-br.md) | [Results](CSharpLessons/StringAllocations/Benchmark.md) | `Span<char>` `TryFormat` & lookup tables |
 | ArrayPool | [English](CSharpLessons/ArrayPool/Tutorial/en.md) · [Português](CSharpLessons/ArrayPool/Tutorial/pt-br.md) | [Results](CSharpLessons/ArrayPool/Benchmark.md) | `ArrayPool<T>.Shared` scratch buffers & `Span<T>` |
+| Ref Structs & Ref Returns | [English](CSharpLessons/RefStructsAndRefReturns/Tutorial/en.md) · [Português](CSharpLessons/RefStructsAndRefReturns/Tutorial/pt-br.md) | [Results](CSharpLessons/RefStructsAndRefReturns/Benchmark.md) | `readonly struct`, `in` parameters, `ref` returns & defensive copy elimination |
 
 ### 2. Data Layout & SIMD
 
