@@ -32,4 +32,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Intrusive linked grid | Storing per-cell entity chains inside pre-allocated `cellHeads[]` and `bodyNext[]` integer arrays with zero per-frame allocations | `Dictionary<(int, int), List<int>>` bucket allocations |
 | Struct state machine | Value-type FSM struct (`AbilitySequenceState`) stored inline in a contiguous array and stepped via `Span<T>` with zero heap allocation per tick or reset | Compiler-generated `<Run>d__` `IEnumerator` iterator classes on the heap |
 | Hot-reload state separation | Storing mutable entity state in a contiguous `AgentState[]` buffer separate from immutable `SimulationRules` and stateless `ISimulationRuleSystem` instances swapped in $O(1)$ | Re-instantiating and migrating heap-allocated OOP agent graphs on reload |
+| Defensive copy | A hidden compiler-generated stack copy created when invoking a non-`readonly` member on a struct passed via `in` or stored in a `readonly` field | Explicit pass-by-value copying |
 
